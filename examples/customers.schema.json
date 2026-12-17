@@ -1,0 +1,9 @@
+{
+  "columns": {
+    "id": {"type": "integer", "required": true, "unique": true, "min": 1},
+    "age": {"type": "integer", "required": true, "min": 18, "max": 120},
+    "income": {"type": "number", "min": 0},
+    "churn": {"type": "string", "required": true, "allowed": ["yes", "no"]}
+  },
+  "allow_extra": false
+}

@@ -2,6 +2,17 @@
 
 A local FastAPI service for inspecting CSV datasets before using them in data and machine learning workflows. Upload a CSV once, then use its dataset ID to profile columns, validate a data contract, or rank numeric vectors.
 
+## Project retrospective
+
+**Problem.** Repeated uploads and ad hoc checks make dataset preparation cumbersome.
+
+**Engineering decision & trade-off.** Use durable dataset IDs, SQLite metadata/local CSV and layered API logic reusing utility functions.
+
+**What changed / evidence.** One stored CSV can be profiled, validated and searched; documented integration tests cover HTTP and storage. No throughput benchmark.
+
+**What I would do differently today.** Add auth, consistency recovery and multi-worker tests; benchmark increasing file sizes.
+
+
 ## What it does
 
 | Operation | Endpoint |
